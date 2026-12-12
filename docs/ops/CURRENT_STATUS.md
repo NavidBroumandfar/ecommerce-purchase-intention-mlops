@@ -2,7 +2,7 @@
 
 - Last updated: 2026-06-25
 - Status: paused
-- Builder-ops source: `/Users/navidbr/Projects/builder-ops/projects/paused/ecommerce-purchase-intention-mlops.md`
+- Source: Internal project status record
 - GitHub repo: `https://github.com/NavidBroumandfar/ecommerce-purchase-intention-mlops.git`
 
 ## Current Objective
