@@ -1,5 +1,7 @@
 # E-commerce Purchase Intention MLOps Pipeline
 
+[![E-commerce Purchase intent. How likely is a browsing session to end in a purchase?](docs/visuals/cover.svg)](https://github.com/NavidBroumandfar/ecommerce-purchase-intention-mlops/wiki)
+
 [![CI](https://github.com/NavidBroumandfar/ecommerce-purchase-intention-mlops/actions/workflows/ci.yml/badge.svg)](https://github.com/NavidBroumandfar/ecommerce-purchase-intention-mlops/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-blue)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange)
@@ -11,6 +13,13 @@ This repository is a portfolio project with production-style structure that pred
 It uses the UCI Online Shoppers Purchasing Intention Dataset and wraps a standard classification task in a local-first MLOps workflow: reproducible preprocessing, model training, evaluation, artifact saving, prediction serving, tests, Docker, CI, and lightweight monitoring documentation.
 
 The project is intentionally scoped as a clean portfolio MVP. It is designed to demonstrate reproducibility, testing, API serving, and model lifecycle thinking without adding unnecessary infrastructure.
+
+<picture>
+  <source media="(max-width: 760px)" srcset="docs/visuals/workflow-mobile.svg">
+  <img width="100%" src="docs/visuals/workflow.svg" alt="Session features feed two candidate models. The selected pipeline supports local predictions and evaluation.">
+</picture>
+
+[Training](src/models/train.py) · [Evaluation](src/models/evaluate.py) · [Prediction API](src/api/main.py)
 
 **Public proof record:** this repository is also summarized on
 [navidbr.me/work/ecommerce-purchase-intention-mlops](https://navidbr.me/work/ecommerce-purchase-intention-mlops)
